@@ -1,0 +1,101 @@
+Order_ID,Date,Product,Category,Price,Quantity,City,Sales_Channel,Payment_Method,Discount_Percent
+1027,2026-01-17,Monitor,Electronics,12000,6,Bengaluru,Online,Cash,5
+1033,2026-03-05,Mouse,Accessories,700,4,Hyderabad,Retail,UPI,15
+1037,2026-04-10,Laptop,Electronics,55000,5,Pune,Retail,Card,15
+1076,2026-05-05,Desk,Furniture,9000,4,Chennai,Retail,UPI,10
+1089,2026-06-21,Office Chair,Furniture,6500,2,Mumbai,Online,Card,10
+1084,2026-06-14,Mouse,Accessories,700,7,Hyderabad,Retail,UPI,0
+1026,2026-06-21,USB Cable,Accessories,350,6,Pune,Retail,UPI,5
+1085,2026-04-08,Headphones,Accessories,2000,6,Hyderabad,Retail,Card,10
+1051,2026-02-03,Printer,Electronics,8500,5,Hyderabad,Retail,Cash,15
+1022,2026-03-24,Webcam,Electronics,2500,8,Bengaluru,Online,Card,10
+1041,2026-04-14,Monitor,Electronics,12000,2,Mumbai,Online,Cash,0
+1075,2026-05-02,Keyboard,Accessories,1500,8,Chennai,Online,Cash,10
+1006,2026-01-25,USB Cable,Accessories,350,6,Chennai,Retail,UPI,15
+1050,2026-01-14,Headphones,Accessories,2000,2,Pune,Retail,UPI,0
+1071,2026-01-19,Webcam,Electronics,2500,8,Pune,Online,Cash,15
+1070,2026-02-20,Monitor,Electronics,12000,3,Bengaluru,Online,UPI,15
+1086,2026-03-13,USB Cable,Accessories,350,7,Chennai,Online,Card,0
+1093,2026-05-17,Printer,Electronics,8500,7,Chennai,Online,Cash,10
+1004,2026-04-25,Monitor,Electronics,12000,5,Bengaluru,Online,Cash,15
+1016,2026-02-26,Printer,Electronics,8500,3,Mumbai,Retail,UPI,0
+1082,2026-04-22,Headphones,Accessories,2000,8,Bengaluru,Retail,Card,15
+1096,2026-04-22,Office Chair,Furniture,6500,5,Chennai,Online,UPI,10
+1010,2026-04-05,Keyboard,Accessories,1500,6,Hyderabad,Retail,Cash,0
+1080,2026-05-30,USB Cable,Accessories,350,1,Mumbai,Retail,Card,0
+1026,2026-06-21,USB Cable,Accessories,350,6,Pune,Retail,UPI,5
+1087,2026-01-14,Desk,Furniture,9000,6,Hyderabad,Online,Cash,0
+1009,2026-01-26,Monitor,Electronics,12000,7,Chennai,Retail,Cash,10
+1005,2026-03-13,Printer,Electronics,8500,3,Hyderabad,Retail,UPI,0
+1081,2026-03-18,Printer,Electronics,8500,7,Pune,Online,Card,5
+1091,2026-05-28,Headphones,Accessories,2000,7,Pune,Online,UPI,5
+1001,2026-01-07,Mouse,Accessories,700,5,Hyderabad,Online,UPI,0
+1059,2026-04-13,Monitor,Electronics,12000,6,Chennai,Online,Card,10
+1065,2026-04-14,Printer,Electronics,8500,5,Mumbai,Online,UPI,15
+1006,2026-01-25,USB Cable,Accessories,350,6,Chennai,Retail,UPI,15
+1057,2026-02-10,Headphones,Accessories,2000,2,Pune,Online,Card,5
+1069,2026-03-14,Mouse,Accessories,700,6,Bengaluru,Online,Cash,10
+1095,2026-04-22,Keyboard,Accessories,1500,3,Mumbai,Retail,Cash,15
+1007,2026-02-01,Desk,Furniture,9000,7,Bengaluru,Retail,Cash,10
+1019,2026-03-10,Desk,Furniture,9000,6,Bengaluru,Retail,Card,5
+1039,2026-01-15,Printer,Electronics,8500,1,Mumbai,Retail,Cash,5
+1094,2026-04-18,Laptop,Electronics,55000,8,Bengaluru,Retail,Card,15
+1073,2026-02-15,Monitor,Electronics,12000,8,Bengaluru,Online,UPI,15
+1060,2026-04-13,Desk,Furniture,9000,6,Bengaluru,Online,Card,5
+1079,2026-05-19,Printer,Electronics,8500,8,Pune,Online,UPI,15
+1014,2026-06-17,Monitor,Electronics,12000,8,Pune,Retail,UPI,10
+1054,2026-01-11,Printer,Electronics,8500,6,Hyderabad,Online,Cash,0
+1074,2026-04-29,Keyboard,Accessories,1500,6,Pune,Retail,Cash,15
+1062,2026-06-05,USB Cable,Accessories,350,2,Pune,Online,Card,0
+1049,2026-02-23,Webcam,Electronics,2500,6,Hyderabad,Retail,Cash,15
+1035,2026-06-16,Laptop,Electronics,,1,Bengaluru,Online,UPI,15
+1068,2026-06-22,Office Chair,Furniture,6500,4,Mumbai,Retail,Cash,5
+1056,2026-04-16,Keyboard,Accessories,1500,1,Hyderabad,Retail,Card,5
+1021,2026-06-13,Headphones,Accessories,2000,4,Hyderabad,Retail,UPI,0
+1013,2026-04-13,,Electronics,8500,5,Bengaluru,Online,Cash,10
+1047,2026-06-17,Webcam,Electronics,2500,1,Mumbai,Retail,Cash,0
+1008,2026-02-19,Webcam,Electronics,2500,2,Bengaluru,Online,Card,0
+1015,2026-03-05,Keyboard,Accessories,1500,5,Mumbai,Retail,Cash,15
+1017,2026-02-09,Mouse,Accessories,700,3,Pune,Online,Card,15
+1020,2026-01-01,Office Chair,Furniture,6500,5,Mumbai,Online,Cash,0
+1018,2026-04-30,Webcam,Electronics,2500,5,Mumbai,Online,Cash,0
+1030,2026-05-28,Webcam,Electronics,2500,8,Hyderabad,Retail,Card,5
+1066,2026-06-23,USB Cable,Accessories,350,,Mumbai,Retail,Card,0
+1023,2026-01-15,Monitor,Electronics,12000,4,Mumbai,Online,UPI,15
+1043,2026-03-03,Printer,Electronics,8500,5,Pune,Online,Cash,10
+1055,2026-05-24,Printer,Electronics,8500,7,Mumbai,Online,UPI,5
+1045,2026-05-18,Mouse,Accessories,700,4,Mumbai,Retail,UPI,10
+1078,2026-04-09,Monitor,Electronics,12000,3,Hyderabad,Online,Card,15
+1048,2026-03-09,Keyboard,Accessories,1500,2,Bengaluru,Online,Card,10
+1040,2026-05-11,Laptop,Electronics,55000,2,Hyderabad,Online,Cash,0
+1032,2026-06-22,Laptop,Electronics,55000,2,Bengaluru,Retail,Cash,10
+1052,2026-01-03,Desk,Furniture,9000,2,Bengaluru,Online,Cash,0
+1029,2026-05-12,Mouse,Accessories,700,4,Chennai,Retail,UPI,5
+1038,2026-02-18,Keyboard,Accessories,1500,5,Hyderabad,Online,Cash,0
+1012,2026-03-11,USB Cable,Accessories,350,4,Chennai,Online,UPI,0
+1003,2026-05-10,Monitor,Electronics,12000,1,Mumbai,Online,Cash,15
+1058,2026-04-28,Monitor,Electronics,12000,6,Chennai,Online,UPI,0
+1081,2026-03-18,Printer,Electronics,8500,7,Pune,Online,Card,5
+1061,2026-03-09,Webcam,Electronics,2500,1,Bengaluru,Retail,Card,10
+1083,2026-04-30,Keyboard,Accessories,1500,3,Mumbai,Online,Card,0
+1088,2026-03-05,Laptop,Electronics,55000,4,Bengaluru,Online,UPI,5
+1097,2026-03-04,Office Chair,Furniture,6500,8,Mumbai,Retail,Card,0
+1053,2026-05-30,Printer,Electronics,8500,3,Pune,Online,UPI,10
+1031,2026-01-25,Mouse,Accessories,700,7,Chennai,Retail,Card,15
+1011,2026-06-12,Webcam,Electronics,2500,3,Mumbai,Online,UPI,15
+1025,2026-05-16,Headphones,Accessories,2000,7,Hyderabad,Online,Cash,10
+1067,2026-03-15,Headphones,Accessories,2000,4,Pune,Retail,Card,15
+1002,2026-01-23,Desk,Furniture,9000,7,Bengaluru,Online,UPI,5
+1072,2026-04-13,Office Chair,Furniture,6500,4,Hyderabad,Online,UPI,15
+1092,2026-06-28,Mouse,Accessories,700,5,Mumbai,Online,Cash,0
+1090,2026-02-12,Printer,Electronics,8500,2,Hyderabad,Retail,UPI,0
+1077,2026-03-11,Monitor,Electronics,12000,6,Chennai,Online,UPI,5
+1036,2026-05-04,Office Chair,Furniture,6500,4,Pune,Online,UPI,15
+1044,2026-03-22,Office Chair,Furniture,6500,2,Bengaluru,Retail,Cash,0
+1034,2026-03-13,Keyboard,Accessories,1500,8,Hyderabad,Online,Card,0
+1046,2026-03-04,Mouse,Accessories,700,6,Chennai,Online,Card,10
+1028,2026-01-19,Laptop,Electronics,55000,1,Hyderabad,Online,UPI,10
+1063,2026-01-01,USB Cable,Accessories,350,4,Chennai,Retail,UPI,10
+1024,2026-05-17,Mouse,Accessories,700,3,Hyderabad,Retail,Cash,5
+1042,2026-01-21,Webcam,Electronics,2500,7,Mumbai,Retail,Card,5
+1064,2026-03-22,Webcam,Electronics,2500,2,Chennai,Retail,Cash,15

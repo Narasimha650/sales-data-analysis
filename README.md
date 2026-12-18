@@ -1,2 +1,2 @@
 # sales-data-analysis
-Sales Data Analysis and Report Generator using Python, Pandas, MySQL, and Excel
+Sales data analysis project using Python and Pandas. Planned stages include MySQL for SQL analysis, Excel reporting, and a Power BI dashboard
