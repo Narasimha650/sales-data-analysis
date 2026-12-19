@@ -1,8 +1,11 @@
 # Sales Data Analysis - Business Insights Report
 
 **Prepared by:** Narasimhulu Sama
+
 **Project Type:** Learning Project
+
 **Analysis Period:** January - June 2026
+
 **Tools:** Python, Pandas and NumPy
 
 ## 1. Executive Summary
